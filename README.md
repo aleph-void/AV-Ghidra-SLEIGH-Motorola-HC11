@@ -21,7 +21,7 @@ A Ghidra extension for the Motorola MC6800 and related MCUs.
 
 ## How to install
 1. Download a prebuilt GhidraMC6800 release for your Ghidra version (this fork's
-   [Releases page](https://github.com/aleph-void/GhidraMC6800/releases) has zips for the three newest Ghidra
+   [Releases page](https://github.com/aleph-void/AV-Ghidra-SLEIGH-Motorola-HC11/releases) has zips for the three newest Ghidra
    releases; the original author's are at
    [sigurasg/GhidraMC6800](https://github.com/sigurasg/GhidraMC6800/releases)), or build it yourself.
 1. Start Ghidra

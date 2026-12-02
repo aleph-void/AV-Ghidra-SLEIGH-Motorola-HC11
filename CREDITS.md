@@ -9,7 +9,7 @@ are listed after them.
 | | |
 |---|---|
 | Source | [sigurasg/GhidraMC6800](https://github.com/sigurasg/GhidraMC6800), commit `713ae0232f6e2f67b67d6ea0cf9b4e7f6864a6b2` (2026-10-23, "Build with Ghidra 12.2 (#55)") |
-| Ghidra-Rare fork | [aleph-void/GhidraMC6800](https://github.com/aleph-void/GhidraMC6800), branch `ghidra-rare` |
+| Ghidra-Rare fork | [aleph-void/AV-Ghidra-SLEIGH-Motorola-HC11](https://github.com/aleph-void/AV-Ghidra-SLEIGH-Motorola-HC11), branch `ghidra-rare` |
 | License | Apache-2.0 (`LICENSE`, unchanged); the Ghidra-Rare additions are under the same license |
 | Original authors | Sigurdur Asgeirsson ([@sigurasg](https://github.com/sigurasg), commits "Sigurdur Asgeirsson" and "Sigurður Ásgeirsson"): the MC6800, MC6801, HD6301 and MC68HC11 SLEIGH specifications, the JSR analyzer, the JUnit disassembly and emulator tests, the build (2022-2026; the MC68HC11 language was added in December 2025, #31). Antonio Vázquez Blanco ([@antoniovazquezblanco](https://github.com/antoniovazquezblanco)): CI setup (2024) |
 
